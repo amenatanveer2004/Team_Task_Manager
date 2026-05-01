@@ -1,0 +1,7 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title><c:out value="${pageTitle != null ? pageTitle : 'Team Task Manager'}"/></title>
+<link rel="stylesheet" href="<c:url value='/webjars/bootstrap/css/bootstrap.min.css'/>"/>
+<link rel="stylesheet" href="<c:url value='/assets/app.css'/>"/>
+

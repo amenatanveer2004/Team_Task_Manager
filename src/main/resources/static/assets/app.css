@@ -1,0 +1,37 @@
+:root {
+    --page-bg: #f6f7fb;
+    --card-radius: 14px;
+}
+
+.bg-surface {
+    background: var(--page-bg);
+    min-height: 100vh;
+}
+
+.auth-wrap {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+.auth-card {
+    width: min(520px, 100%);
+    border-radius: calc(var(--card-radius) + 4px);
+}
+
+.card {
+    border-radius: var(--card-radius);
+}
+
+table.table thead th {
+    font-weight: 600;
+}
+
+.navbar {
+    box-shadow: 0 1px 0 rgba(16, 24, 40, 0.06);
+}
+
+.badge.text-bg-light.border {
+    background: #fff !important;
+}
